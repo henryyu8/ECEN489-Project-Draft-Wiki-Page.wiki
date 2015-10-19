@@ -16,6 +16,8 @@
 **Teensy 3.1:** the Teensy corresponding file can be found at: [TEENSY CODE](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project1/TeensyCode/TeensyCode.ino).  
 
 ## Interfaces and Networking
-
+The calibration of pump (voltage/PWM V.S. Flow Rate (L/h)) is as follow:  
+y=441.81098901099+3.5575091575092x  
+(http://tinypic.com/r/s2dsvc/8)  
 
 ## Data Visualization
